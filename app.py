@@ -8,14 +8,13 @@ import psutil
 from flask import Flask, jsonify, request, Response, send_from_directory
 from werkzeug.utils import secure_filename
 
-APP_NAME = "Home"   # name shown under the home screen icon
+APP_NAME = "Dashboard UI"   # name shown under the home screen icon
 
-# ---- edit these ----
-LAT, LON = 40.71, -74.01          # for weather (Open-Meteo, no API key)
+LAT, LON = 44.0521, -123.0868          # for weather (Open-Meteo, no API key)
 UNITS = "fahrenheit"              # or "celsius"
 WEEK_START = 0                    # 0 = Sunday, 1 = Monday
 UPLOAD_DIR = ""                   # blank = "uploads" folder next to app.py, or e.g. "/mnt/usb"
-MAX_UPLOAD_GB = 4                 # biggest single file allowed
+MAX_UPLOAD_GB = 5                 # biggest single file allowed
 LINKS = [("Router", "http://192.168.1.1"),("Canvas","https://canvas.uoregon.edu"), ("Claude", "https://claude.ai/new"),
          ("Remote Connect", "https://connect.raspberrypi.com/devices")]
 # Other Pis to show in the carousel. Each one runs this same app.
