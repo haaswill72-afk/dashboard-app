@@ -18,7 +18,7 @@ UPLOAD_DIR = ""                   # blank = "uploads" folder next to app.py, or 
 MAX_UPLOAD_GB = 4                 # biggest single file allowed
 LINKS = [("Router", "http://192.168.1.1"),("Canvas","https://canvas.uoregon.edu") ,("Pi-hole", "http://pi.hole/admin"),
          ("Jellyfin", "http://pi.local:8096"), ("Claude", "https://claude.ai/new"),
-         ("Remote Connect", "https://connect.raspberrypi.com/devices")]
+         ("Remote c", "https://connect.raspberrypi.com/devices")]
 # Other Pis to show in the carousel. Each one runs this same app.
 # Use its Tailscale address:  ("Name", "http://100.x.x.x:8000")
 PEERS = [
