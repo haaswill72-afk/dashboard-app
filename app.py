@@ -8,7 +8,7 @@ import psutil
 from flask import Flask, jsonify, request, Response, send_from_directory
 from werkzeug.utils import secure_filename
 
-APP_NAME = "Dashboard UI"   # name shown under the home screen icon
+APP_NAME = "Dashboard HUD"   # name shown under the home screen icon
 
 LAT, LON = 44.0521, -123.0868          # for weather (Open-Meteo, no API key)
 UNITS = "fahrenheit"              # or "celsius"
@@ -16,7 +16,10 @@ WEEK_START = 0                    # 0 = Sunday, 1 = Monday
 UPLOAD_DIR = ""                   # blank = "uploads" folder next to app.py, or e.g. "/mnt/usb"
 MAX_UPLOAD_GB = 5                 # biggest single file allowed
 LINKS = [("Router", "http://192.168.1.1"),("Canvas","https://canvas.uoregon.edu"), ("Claude", "https://claude.ai/new"),
-         ("Remote Connect", "https://connect.raspberrypi.com/devices")]
+         ("Remote Connect", "https://connect.raspberrypi.com/devices"), ("Tailscale Machines","https://console.tailscale.com/admin/machines?refreshed=true"),
+         ("Github", "https://github.com/haaswill72-afk"), ("Dashboard Repo", "https://github.com/haaswill72-afk/dashboard-app")
+         ]
+
 # Other Pis to show in the carousel. Each one runs this same app.
 # Use its Tailscale address:  ("Name", "http://100.x.x.x:8000")
 PEERS = [
